@@ -11,3 +11,7 @@ Route::get('/', function () {
 Route::get('/timetable', [TimetableController::class, 'index']);
 
 Route::get('/entries', [TimetableEntryController::class, 'index']);
+
+Route::get('/entries/create', [TimetableEntryController::class, 'create']);
+
+Route::post('/entries', [TimetableEntryController::class, 'store']);
